@@ -10,6 +10,7 @@
 # Local working folders (never published)
 /Plan/
 /scratch/
+/private-knowledge/
 CLAUDE.local.md
 .claude/settings.local.json
 
